@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>La Torre Urbanizaciones — Lotes en Santa Cruz, Bolivia</title>
+<meta name="description" content="La Torre Urbanizaciones: 5 proyectos de lotes en el norte de Santa Cruz. Oficinas en Montero y Mineros.">
+<link rel="icon" href="assets/logo-la-torre.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/estilo.css">
+<style>
+.inicio{padding:90px 0 40px;text-align:center}
+.inicio img{width:min(380px,70vw);margin:0 auto 10px}
+.inicio p{max-width:620px;margin:0 auto}
+#proyectos{padding:40px 0 100px}
+.tarjetas{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;margin-top:40px}
+.tarjeta{border-radius:var(--radio);overflow:hidden;background:#fff;border:1px solid var(--borde);box-shadow:var(--sombra);text-decoration:none;color:inherit;display:flex;flex-direction:column;transition:transform .25s}
+a.tarjeta:hover{transform:translateY(-4px)}
+.tarjeta img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.tarjeta div{padding:22px 24px}
+.tarjeta h3{color:var(--naranja);font-size:1.5rem;margin:0 0 .2em}
+.tarjeta.pronto{display:grid;place-content:center;min-height:300px;text-align:center;color:#8A96A3;background:var(--fondo-suave);box-shadow:none}
+</style>
+</head>
+<body>
+<header class="encabezado"><div class="contenedor">
+  <a class="logo" href="./"><img src="assets/logo-la-torre.png" alt="La Torre Urbanizaciones" width="900" height="628"></a>
+  <nav class="menu"><a href="./" aria-current="page">Inicio</a><a href="#proyectos">Proyectos</a>
+  <a class="boton boton-naranja" href="https://wa.me/59168946333?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20sus%20lotes" target="_blank" rel="noopener">Escríbenos</a></nav>
+</div></header>
+<main>
+  <section class="inicio contenedor">
+    <img src="assets/logo-la-torre.png" alt="" width="900" height="628">
+    <p>Lotes para construir tu casa en el norte de Santa Cruz, con plan de pagos en bolivianos.</p>
+  </section>
+  <section id="proyectos"><div class="contenedor">
+    <h2 style="text-align:center">Nuestros <span class="script">proyectos</span></h2>
+    <div class="tarjetas">
+      <a class="tarjeta" href="proyectos/torre-saavedra/"><img src="proyectos/torre-saavedra/media/dron-1.jpg" alt="Vista aérea de La Torre Saavedra"><div><h3>La Torre Saavedra</h3><p>Saavedra · Santa Cruz</p></div></a>
+      <div class="tarjeta pronto">Próximamente</div>
+      <div class="tarjeta pronto">Próximamente</div>
+      <div class="tarjeta pronto">Próximamente</div>
+      <div class="tarjeta pronto">Próximamente</div>
+    </div>
+  </div></section>
+</main>
+</body>
+</html>
