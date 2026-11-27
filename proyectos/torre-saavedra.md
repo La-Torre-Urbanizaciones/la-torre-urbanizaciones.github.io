@@ -2,7 +2,7 @@
 
 **Lema: «Cerca de todo»**
 
-Página web: https://peredodiego37-sudo.github.io/latorre/proyectos/torre-saavedra/
+Página web: https://la-torre-urbanizaciones.github.io/proyectos/torre-saavedra/
 
 Proyecto de **La Torre Urbanizaciones** en Saavedra (municipio de General Saavedra), Santa Cruz, Bolivia.
 
