@@ -7,7 +7,18 @@ Página web: https://peredodiego37-sudo.github.io/latorre/proyectos/torre-saaved
 Proyecto de **La Torre Urbanizaciones** en Saavedra (municipio de General Saavedra), Santa Cruz, Bolivia.
 
 ## Descripción
-Lotes junto a la carretera Saavedra – San Juan de los Amarillos, con acceso por la Avenida Circunvalación Este. La urbanización está planificada con manzanos ordenados, áreas verdes y un área de equipamiento para la comunidad. Ya hay vecinos construyendo su casa y la zona cuenta con tendido eléctrico.
+**Invierte en tu futuro, cerca de todo.**
+
+Torre Saavedra, un proyecto de La Torre Urbanizaciones, combina ubicación estratégica, conectividad y planificación urbana para que construyas tu hogar en una zona con proyección de crecimiento.
+
+Ubicada sobre la carretera Saavedra – San Juan de los Amarillos, con acceso por la Avenida Circunvalación Este. La urbanización tiene manzanos ordenados, áreas verdes y un área de equipamiento para la comunidad, y ya hay vecinos construyendo su casa.
+
+El lugar ideal para construir tu hogar, disfrutar en familia y consolidar tu patrimonio.
+
+## Servicios
+- Agua.
+- Electricidad (tendido eléctrico instalado).
+- Avenida principal pavimentada.
 
 ## Cerca de todo
 - Cerca de la plaza principal del municipio de Saavedra.
