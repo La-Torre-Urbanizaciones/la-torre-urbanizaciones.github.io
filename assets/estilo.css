@@ -20,6 +20,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{margin:0;font-family:var(--sans);font-size:17px;line-height:1.65;color:var(--texto);background:#fff}
 img,video{max-width:100%;display:block}
+img{height:auto} /* respeta la proporción aunque la etiqueta traiga width/height */
 a{color:var(--azul)}
 .contenedor{width:min(1180px,92vw);margin-inline:auto}
 
